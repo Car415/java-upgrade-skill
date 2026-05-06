@@ -1,0 +1,29 @@
+{
+  "skill_name": "rrcp-java21-springboot-upgrade",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Use the proven HKMA acquisition Java 21 / Spring Boot 3 PR org/rrcp-hkma-acquisition#123 to upgrade my local Maven-based ASIC acquisition service. Fetch the PR through the GitHub API with a PAT, analyze the diff, check Java 21 and Maven 3.9 first, apply the equivalent migration changes locally, and run compile plus unit tests.",
+      "expected_output": "The agent checks Java 21 and Maven 3.9 prerequisites, fetches PR artifacts with the bundled PowerShell script, maps HKMA acquisition changes to ASIC acquisition code, updates Java/Spring Boot/Jakarta/Maven/test configuration, and reports Maven verification results.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I have a MAS eligibility service cloned from HKMA eligibility. Please upgrade it from Java 8 and Spring Boot 2.6.4 to Java 21 and Spring Boot 3.5.18 using sample PR bank/rrcp-hkma-eligibility#87 as the model. Include cucumber test fixes and Kubernetes startup readiness changes if the sample PR has them.",
+      "expected_output": "The agent checks Java 21 and Maven 3.9, analyzes the sample PR by concern, applies equivalent local Maven changes, preserves MAS-specific behavior, and verifies with explicit Maven compile, unit test, cucumber/integration, package, and relevant deployment/startup commands.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Create a migration plan for JFSA submission using the approved HKMA submission upgrade PR enterprise/rrcp-hkma-submission#456. Do not edit files yet; show which files and patterns you would apply, including javax to jakarta and Spring Security changes.",
+      "expected_output": "The agent fetches or plans to fetch GitHub PR artifacts, groups sample changes by concern, maps HKMA submission to JFSA submission, and produces a concrete file-level migration plan without applying edits.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Make this Java 21 / Spring Boot 3 upgrade workflow usable in VS Code Copilot Agent Mode. Copilot is the only authorized AI coding tool here, so give me workspace instructions, a first-agent prompt, and guidance for using the GitHub PR fetch script from the VS Code terminal.",
+      "expected_output": "The agent provides Copilot-compatible workspace instructions, prompt templates, GitHub PR fetch usage, and guardrails that do not depend on Codex-specific tooling.",
+      "files": []
+    }
+  ]
+}
